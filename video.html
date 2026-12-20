@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lock Green — Video Promocional Oficial 9:16 (15s)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 25%, #132c16 0%, #080b08 65%);
+      color: #f7faf7;
+      font-family: 'Inter', system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      gap: 20px;
+    }
+    .topbar {
+      width: min(520px, 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.04em;
+    }
+    .title strong { color: #84eb34; }
+    .actions {
+      display: flex;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #84eb34 0%, #65c922 100%);
+      color: #081405;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f7faf7;
+    }
+    .phone-frame {
+      width: min(410px, 92vw);
+      aspect-ratio: 9 / 16;
+      max-height: 78vh;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #000;
+      border: 2px solid rgba(132, 235, 52, 0.42);
+      box-shadow: 0 32px 90px -20px rgba(0, 0, 0, 0.9), 0 0 40px -12px rgba(101, 201, 34, 0.35);
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: #080b08;
+    }
+    .meta {
+      font-size: 0.82rem;
+      color: #a6b2ab;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">LOCK <strong>GREEN</strong> · Promo 9:16</div>
+    <div class="actions">
+      <a class="btn btn-ghost" href="index.html">← Ver web</a>
+      <a class="btn btn-primary" href="assets/lock-green-promo.mp4" download="lock-green-promo-9x16.mp4">Descargar MP4</a>
+    </div>
+  </div>
+  <div class="phone-frame">
+    <video id="promoVideo" src="assets/lock-green-promo.mp4" controls playsinline preload="metadata"></video>
+  </div>
+  <p class="meta">1080×1920 · 30 fps · 15.0 s · Locución venezolana sincronizada · @lock.green.ca2020</p>
+</body>
+</html>
